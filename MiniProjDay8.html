@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniProject Day8</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        .card-container{
+            display: flex;
+            gap: 20px;
+            width: 150vh;
+            justify-content: center;
+        }
+
+        .card1{
+            flex: 1;
+            background: #fff;
+            border: 2px solid #ccc;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card1 img{
+            width: 50%;
+            height: 100px;
+            /* border-radius: 8px; */
+             margin-bottom: 10px;
+        }
+
+        button{
+            margin-top: 10px;
+            padding: 10px;
+            width: 100%;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background: rgb(139, 218, 12);
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Task 1 - Card Layout</h2>
+
+    <div class="card-container">
+
+        <div class="card1">
+            <img src="flow.jpg">
+            <h3>Card 1</h3>
+            <p>This Card is Flowers.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card1">
+            <img src="nat.jpg">
+            <h3>Card 2</h3>
+            <p>This Card is Natural scenary.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card1">
+            <img src="online.jpg">
+            <h3>Card 3</h3>
+            <p>This Card is Online Shopping.</p>
+            <button>Read More</button>
+        </div>
+
+    </div><br><br>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .features{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card{
+            
+            background: white;
+            width: 300px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .card img{
+            width: 140px;
+            height: 100px;
+            margin-bottom: 10px;
+        }
+
+        .card h3{
+            margin: 10px 0 5px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .card p{
+            color: #555;
+            font-size: 15px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>Task 2 - Feature Section</h2>
+
+    <div class="features">
+
+        <div class="card">
+            <img src="shin.webp" alt="Feature 1">
+            <h3>Fast Performance</h3>
+            <p><b>Experience lightning-fast load times.</b></p>
+        </div>
+
+        <div class="card">
+            <img src="flow.jpg" alt="Feature 2">
+            <h3>Secure Platform</h3>
+            <p><b>Enhanced security to protect your data.</b></p>
+        </div>
+
+        <div class="card">
+            <img src="fes.jpg" alt="Feature 3">
+            <h3>Easy Integration</h3>
+            <p><b>Seamless integration with your tools.</b></p>
+        </div>
+
+    </div><br><br>
+
+    
+<style>
+        body{
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        .card-container{
+            display: flex;
+            gap: 20px;
+            width: 150vh;
+            justify-content: center;
+        }
+
+        .card2{
+            flex: 1;
+            background: #fff;
+            border: 2px solid #ccc;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card2 img{
+            width: 50%;
+            height: 100px;
+            /* border-radius: 8px; */
+             margin-bottom: 10px;
+        }
+
+        button{
+            margin-top: 10px;
+            padding: 10px;
+            width: 100%;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background: rgb(139, 218, 12);
+        }
+        .special{
+            align-self: flex-end;   /* Align one card differently */
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Task 3 - Responsive Card Layout</h2>
+
+    <div class="card-container">
+
+        <div class="card2">
+            <img src="apples-on-a-tree-branch.webp">
+            <h3>Apple</h3>
+            <p>This Apple is healthy Nutrient.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card2 special">
+            <img src="orange.jpg">
+            <h3>Orange</h3>
+            <p>This Orange is Citric Acid.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card2">
+            <img src="grape_229112122.jpg">
+            <h3>Grape</h3>
+            <p>This Grape is blood circulated </p>
+            <button>Read More</button>
+        </div>
+
+    </div><br><br>
+
+    <h2>Task 4 - Responsive Product</h2>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f3f3f3;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    
+    .card-container4 {
+        display: flex;
+        flex-wrap: wrap;
+        /* justify-content: center;
+        gap: 10px; */
+    }
+
+    
+    .card4 {
+        background: white;
+        width: 90%;
+        flex-basis: 30%;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .card4 img {
+        width: 70px;
+        height: 70px;
+        object-fit: contain;
+    }
+
+    .card4 h3 {
+        margin: 15px 0 5px;
+        font-size: 20px;
+    }
+
+    .price {
+        margin-top: 5px;
+        font-size: 18px;
+        color: #ff5722;
+        font-weight: bold;
+    }
+
+    .card4 p {
+        color: #555;
+        font-size: 15px;
+    }
+
+    
+</style>
+</head>
+<body>
+
+<h2>Our Products</h2>
+<div class="card-container4">
+
+  
+    <div class="card4">
+        <img src="wire.webp" alt="">
+        <h4>Featured Product</h4>
+        <h3>Featured Headphones</h3>
+        <p>High-quality sound with noise cancellation.</p>
+        <div class="price">₹199</div>
+    </div>
+
+    
+    <div class="card4">
+        <img src="ear.jpg" alt="">
+        <h4>Product 1</h4>
+        <h3>Wireless Earbuds</h3>
+        <p>Compact and powerful sound.</p>
+        <div class="price">₹799</div>
+    </div>
+
+    <div class="card4">
+        <img src="smartw.jpg" alt="">
+        <h4>Product 2</h4>
+        <h3>Smart Watch</h3>
+        <p>Track fitness and notifications.</p>
+        <div class="price">₹1999</div>
+    </div>
+
+</div>
+
+
+<h2>Task 5 - Pricing Table Layout</h2>
+
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+
+    .price-container 
+    {
+        width: 90%;
+        max-width: 900px;
+        margin: 40px auto;
+        display: flex;
+        gap: 20px;
+    }
+
+    .price-card 
+    {
+        flex: 1;
+        padding: 20px;
+        border-radius: 8px;
+        color: white;
+        text-align: center;
+    }
+
+   
+    .basic {
+        background: #554b06;
+    }
+
+    .pro {
+        background: #3e20d1;
+    }
+
+    .premium {
+        background: #ae0fa0;
+    }
+
+    .price {
+        font-size: 30px;
+        margin: 15px 0;
+    }
+   .price-card:hover
+    { 
+        transform: scale(1.05); 
+        box-shadow: 0 0 10px #ef0707;
+     }
+
+    .premium 
+    {
+         border: 3px solid yellow;
+     }
+
+   
+</style>
+
+
+
+<div class="price-container">
+
+
+<div class="price-card basic">
+    <h3>Basic</h3>
+    <div class="price">Rs.5000</div>
+    <p>100 calls</p>
+    <p>Basic Support</p>
+</div>
+
+<div class="price-card pro">
+    <h3>Pro</h3>
+    <div class="price">Rs.10000</div>
+    <p>200 calls</p>
+    <p>Priority Support</p>
+</div>
+
+<div class="price-card premium">
+    <h3>Premium</h3>
+    <div class="price">Rs.15000</div>
+    <p>500 calls</p>
+    <p>24/7 Support</p>
+</div>
+</div><br><br>
+
+<h2>Task 6 - Flexbox Navigation Bar</h2>
+
+    <br><style>
+        body{
+            margin: 0;
+            font-family: Arial;
+        }
+
+      
+        .navbar1{
+            background: linear-gradient(90deg, #ea24b8, #283e51);
+            padding: 15px 20px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+    
+        .logo{
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .menu a{
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+        }
+
+     
+        .menu a:hover{
+            color: yellow;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar1">
+
+        <div class="logo">Flexbox Navigation Bar</div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div><br><br>
+
+    <h2>Task 7 - Flexbox Contact Section</h2>
+
+<style>
+    .contact-box {
+        display: flex;
+        gap: 20px;
+        padding: 20px;
+        background: #f2f2f2;
+    }
+
+    .left, .right {
+        flex: 1;
+        background: white;
+        padding: 15px;
+        border-radius: 8px;
+        width: 40px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 8px;
+        margin: 8px 0;
+    }
+
+    button {
+        padding: 8px 15px;
+        background: blue;
+        color: white;
+        border: none;
+    }
+
+   
+    @media(max-width:700px){
+        .contact-box {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+<body>
+
+
+
+<div class="contact-box">
+
+    
+    <div class="left">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button>Send</button>
+    </div>
+
+   
+    <div class="right">
+        <p><b>Phone:</b> 9586582522</p>
+        <p><b>Email:</b> vts@gmail.com</p>
+        <p><b>Address:</b> Chennai</p>
+    </div>
+
+</div><br><br>
+
+
+<h1>Task 8 - Newsletter Signup Banner</h1>
+<style>
+
+.banner
+{
+  width:100vw; 
+  background:#ed0fc0;
+  padding:1rem;
+  text-align:center;
+}
+.banner h2
+{
+  font-size:5vmin;
+}
+.banner p
+{
+  font-size:1rem;
+}
+.banner input
+{
+  width:60%;
+  padding:8px;
+  font-size:1em;
+}
+.banner button
+{
+  padding:8px 16px; 
+  margin-left:5px;
+  width: 100px;
+}
+</style>
+</head>
+<body>
+
+<div class="banner">
+  <h2>Subscribe</h2>
+  <p>The "subscriptions join button" refers to the "Join" button on a YouTube channel, which allows 
+    viewers to become a paying member for exclusive perks</p>
+  <input type="email" placeholder="Enter email">
+  <button>Sign Up</button>
+</div><br><br>
+
+</body>
+</html>
+
+    
+</body>
+</html>
